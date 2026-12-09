@@ -1,1 +1,15 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Drone Enterprise Simulator</title><meta property="og:title" content="Drone Enterprise Simulator"><style>html,body{margin:0;height:100%;background:#0d1430}body{display:flex;align-items:center;justify-content:center}video{width:100%;max-height:100vh;max-height:100dvh}</style><video src="trailer.mp4" poster="poster.jpg" controls playsinline preload="auto"></video></html>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Drone Enterprise Simulator</title><meta property="og:title" content="Drone Enterprise Simulator"><meta property="og:image" content="poster.jpg">
+<style>
+html,body{margin:0;background:#0d1430;color:#fff;font-family:system-ui,sans-serif}
+.v{display:flex;justify-content:center;background:#000}video{width:100%;max-width:1600px;max-height:92vh;max-height:92dvh}
+h2{font-weight:900;letter-spacing:.04em;text-align:center;color:#ffcd28;margin:28px 0 14px;font-size:clamp(20px,4vw,34px)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;padding:0 12px 30px;max-width:1600px;margin:auto}
+.g a{display:block;border-radius:8px;overflow:hidden;line-height:0}.g img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .2s}.g img:hover{transform:scale(1.04)}
+</style>
+<div class="v"><video src="trailer.mp4" poster="poster.jpg" controls playsinline preload="auto"></video></div>
+<h2>SCREENSHOTS</h2>
+<div class="g" id="g"></div>
+<script>
+fetch("shots/list.txt").then(r=>r.text()).then(t=>{for(const n of t.split("\n").filter(Boolean)){const a=document.createElement("a");a.href="shots/"+n;a.innerHTML='<img loading="lazy" src="shots/'+n+'" alt="">';g.appendChild(a)}})
+</script>
+</html>
